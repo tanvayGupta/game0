@@ -28,10 +28,6 @@ window/size/window_height_override=640
 window/stretch/mode="canvas_items"
 window/handheld/orientation=1
 
-[global_group]
-
-hit_zone=""
-
 [physics]
 
 3d/physics_engine="Jolt Physics"

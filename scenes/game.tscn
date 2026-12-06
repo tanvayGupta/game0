@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://cty6c8tckw0d7"]
 
 [ext_resource type="Script" uid="uid://ddi07f5n7bd25" path="res://scripts/game.gd" id="1_uwrxv"]
+[ext_resource type="PackedScene" uid="uid://lu1fiijpqjqy" path="res://scenes/hud.tscn" id="2_yqjtg"]
 
 [node name="Game" type="Control" unique_id=1226819884]
 layout_mode = 3
@@ -60,8 +61,6 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="HUD" type="Control" parent="." unique_id=1603876724]
+[node name="Hud" parent="." unique_id=1892662147 instance=ExtResource("2_yqjtg")]
+z_index = 1
 layout_mode = 1
-anchors_preset = 10
-anchor_right = 1.0
-grow_horizontal = 2

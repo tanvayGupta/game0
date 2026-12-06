@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://lu1fiijpqjqy"]
+
+[ext_resource type="Script" uid="uid://ciimcho7fs4j8" path="res://scripts/hud.gd" id="1_ahhtf"]
+
+[sub_resource type="Gradient" id="Gradient_toqtt"]
+offsets = PackedFloat32Array(0, 0.53125, 1)
+colors = PackedColorArray(0, 0, 0, 0.75000006, 0, 0, 0, 0.37, 0, 0, 0, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_ahhtf"]
+gradient = SubResource("Gradient_toqtt")
+fill_from = Vector2(0.5572917, 0)
+fill_to = Vector2(0.546875, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_oo0fn"]
+font_size = 32
+
+[node name="Hud" type="Control" unique_id=1892662147]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ahhtf")
+
+[node name="ScorePanel" type="Panel" parent="." unique_id=214160055]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+offset_bottom = 100.0
+grow_horizontal = 2
+
+[node name="Gradient" type="TextureRect" parent="ScorePanel" unique_id=1784501688]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("GradientTexture2D_ahhtf")
+
+[node name="ScoreLabel" type="Label" parent="ScorePanel" unique_id=292958221]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "SCORE 0"
+label_settings = SubResource("LabelSettings_oo0fn")
+horizontal_alignment = 1
+vertical_alignment = 1

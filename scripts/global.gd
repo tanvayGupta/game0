@@ -3,6 +3,8 @@ extends Node
 signal score_changed(new_score: int)
 
 var score: int = 0
+var hitZonerelative : float = 0.75
+var fall_speed: float = 500.0
 
 func add_score(points: int) -> void:
 	score += points

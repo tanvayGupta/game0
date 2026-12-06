@@ -1,7 +1,5 @@
-
 extends Control
 
-@onready var hit_zone = get_tree().get_first_node_in_group("hit_zone")
 @export var tile_scene = preload("res://scenes/tile.tscn")
 @export var spawn_interval: float = 0.82
 
@@ -13,10 +11,10 @@ func update_layout() -> void:
 
 	# Hit zone occupies a small horizontal strip
 	# at approximately 82% of screen height.
-	var hit_y = screen_size.y * 0.82
-
-	hit_zone.position = Vector2(0, hit_y)
-	hit_zone.size = Vector2(screen_size.x, 5)
+	#var hit_y = screen_size.y * 0.82
+#
+	#hit_zone.position = Vector2(0, hit_y)
+	#hit_zone.size = Vector2(screen_size.x, 5)
 
 
 var timer: float = 0.0
@@ -36,4 +34,5 @@ func spawn_tile() -> void:
 	
 func game_over() -> void:
 	print("GAME OVER!")
+	Global.reset_score()
 	get_tree().reload_current_scene()
