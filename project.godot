@@ -11,8 +11,26 @@ config_version=5
 [application]
 
 config/name="game0"
+run/main_scene="uid://cty6c8tckw0d7"
 config/features=PackedStringArray("4.6", "Forward Plus")
 config/icon="res://icon.svg"
+
+[autoload]
+
+Global="*uid://dsgc8bxepxjyk"
+
+[display]
+
+window/size/viewport_width=720
+window/size/viewport_height=1280
+window/size/window_width_override=360
+window/size/window_height_override=640
+window/stretch/mode="canvas_items"
+window/handheld/orientation=1
+
+[global_group]
+
+hit_zone=""
 
 [physics]
 

@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cp4ea08722yi1"]
+
+[ext_resource type="Script" uid="uid://dmn86clt8ldfm" path="res://scripts/tile.gd" id="1_3dk36"]
+
+[node name="Tile" type="ColorRect" unique_id=1375328100]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -540.0
+offset_bottom = -980.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.2901961, 0.30980393, 0.3529412, 1)
+script = ExtResource("1_3dk36")
+
+[connection signal="gui_input" from="." to="." method="_on_gui_input"]
