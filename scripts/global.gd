@@ -4,7 +4,9 @@ signal score_changed(new_score: int)
 
 var score: int = 0
 var hitZonerelative : float = 0.75
-var fall_speed: float = 500.0
+var bpm: float = 0.0
+var tileHeight: float = 0.0
+var tileWidth: float = 0.0
 
 func add_score(points: int) -> void:
 	score += points

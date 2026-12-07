@@ -1,7 +1,9 @@
 [gd_scene format=3 uid="uid://cty6c8tckw0d7"]
 
 [ext_resource type="Script" uid="uid://ddi07f5n7bd25" path="res://scripts/game.gd" id="1_uwrxv"]
+[ext_resource type="Texture2D" uid="uid://bmpdjbtcggb45" path="res://assets/backgrounds/bg1.png" id="2_lbhrr"]
 [ext_resource type="PackedScene" uid="uid://lu1fiijpqjqy" path="res://scenes/hud.tscn" id="2_yqjtg"]
+[ext_resource type="Script" uid="uid://bik28j8ymhcrk" path="res://scripts/audio_stream_player.gd" id="3_lnu2h"]
 
 [node name="Game" type="Control" unique_id=1226819884]
 layout_mode = 3
@@ -10,13 +12,15 @@ offset_right = 720.0
 offset_bottom = 1280.0
 script = ExtResource("1_uwrxv")
 
-[node name="Background" type="ColorRect" parent="." unique_id=2018995383]
+[node name="Background" type="TextureRect" parent="." unique_id=1687979265]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+texture = ExtResource("2_lbhrr")
+expand_mode = 3
 
 [node name="Board" type="Control" parent="." unique_id=513632715]
 layout_mode = 1
@@ -38,22 +42,25 @@ theme_override_constants/separation = 2
 [node name="Lane1" type="ColorRect" parent="Board/Lanes" unique_id=1688581482]
 layout_mode = 2
 size_flags_horizontal = 3
+color = Color(1, 1, 1, 0.28100002)
 
 [node name="Lane2" type="ColorRect" parent="Board/Lanes" unique_id=1906409834]
 layout_mode = 2
 size_flags_horizontal = 3
-color = Color(0.6666667, 1, 1, 1)
+color = Color(0.66668326, 1, 1, 0.238)
 
 [node name="Lane3" type="ColorRect" parent="Board/Lanes" unique_id=430293968]
 layout_mode = 2
 size_flags_horizontal = 3
+color = Color(1, 1, 1, 0.36200002)
 
 [node name="Lane4" type="ColorRect" parent="Board/Lanes" unique_id=1752577325]
 layout_mode = 2
 size_flags_horizontal = 3
-color = Color(1, 0.78431374, 1, 1)
+color = Color(1, 0.7845677, 1, 0.45200002)
 
 [node name="TileContainer" type="Control" parent="." unique_id=552015578]
+unique_name_in_owner = true
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -64,3 +71,7 @@ grow_vertical = 2
 [node name="Hud" parent="." unique_id=1892662147 instance=ExtResource("2_yqjtg")]
 z_index = 1
 layout_mode = 1
+
+[node name="AudioManager" type="AudioStreamPlayer" parent="." unique_id=95279522]
+unique_name_in_owner = true
+script = ExtResource("3_lnu2h")

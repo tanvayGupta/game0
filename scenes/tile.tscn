@@ -10,7 +10,7 @@ offset_right = -540.0
 offset_bottom = -980.0
 grow_horizontal = 2
 grow_vertical = 2
-color = Color(0.2901961, 0.30980393, 0.3529412, 1)
+color = Color(0, 0, 0, 1)
 script = ExtResource("1_3dk36")
 
 [connection signal="gui_input" from="." to="." method="_on_gui_input"]

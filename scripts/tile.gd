@@ -1,10 +1,16 @@
 extends ColorRect
 
-@export var fall_speed = Global.fall_speed
+@export var fall_speed = Global.bpm*7
 @export var accuracy_ratio: float = 0.13
 
 var clicked: bool = false
 
+func _ready() -> void:
+	size.x = (get_viewport_rect().size.x / 4)-2
+	size.y = get_viewport_rect().size.y / 4
+	Global.tileHeight = size.y
+	Global.tileWidth = size.x
+	
 func _process(delta: float) -> void:
 	position.y += fall_speed * delta
 	
