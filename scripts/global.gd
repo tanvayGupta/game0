@@ -7,6 +7,7 @@ var hitZonerelative : float = 0.75
 var bpm: float = 0.0
 var tileHeight: float = 0.0
 var tileWidth: float = 0.0
+var lane_cooldown: float = 0.85
 var speedCoefficient: float = 6.7
 
 func add_score(points: int) -> void:
