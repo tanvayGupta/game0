@@ -15,7 +15,7 @@ func prepare_beat_events() -> void:
 
 func _ready() -> void:
 	#update_layout()
-	if level_loader.load_level("res://assets/levels/library/song_001_gameplay.json"):
+	if level_loader.load_level("res://assets/levels/library/level_processed.json"):
 		print("Level loaded!")
 		print("BPM: ", level_loader.level_data["bpm"])
 		Global.bpm = level_loader.level_data["bpm"]
@@ -81,7 +81,7 @@ func get_tile_travel_time() -> float:
 	
 	
 
-	return distance / (Global.bpm * 7.0)
+	return distance / (Global.bpm * Global.speedCoefficient)
 	
 func game_over() -> void:
 	print("GAME OVER!")

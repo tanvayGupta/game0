@@ -1,6 +1,6 @@
 extends ColorRect
 
-@export var fall_speed = Global.bpm*7
+@export var fall_speed = Global.bpm*Global.speedCoefficient
 @export var accuracy_ratio: float = 0.13
 
 var clicked: bool = false
